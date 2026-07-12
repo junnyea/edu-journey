@@ -1,7 +1,5 @@
 """Main application module."""
 
-from typing import None
-
 
 def greet(name: str) -> str:
     """Generate a greeting message.
